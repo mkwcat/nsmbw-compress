@@ -9,7 +9,7 @@ add_executable(nsmbw-compress
   rl.c
   lh.c
   lrc.c
-  filter_diff.c
+  diff.c
   szs.c
   ash.c
   asr.c
